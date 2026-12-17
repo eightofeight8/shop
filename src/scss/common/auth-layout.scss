@@ -1,0 +1,114 @@
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    min-height: 100dvh;
+
+    // .wrapper__logo {}
+    &__logo {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-right: 1px solid #d4d6e0;
+    }
+
+    &__img {
+        max-width: 100%;
+        max-height: 100dvh;
+    }
+
+    &__form {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+    }
+}
+
+.enter {
+    max-width: 324px;
+    width: 100%;
+    
+    &__label {
+        display: flex !important;
+    }
+    
+    &__file {
+        display: none;
+    }
+
+    &__img {
+        max-width: 288px;
+        width: 100%;
+        border: 1px solid #eee;
+        border-radius: 10px;
+        box-shadow: 15px 20px 45px 0 rgba(233, 233, 233, 0.25);
+        }
+    
+    &__title {
+        font-weight: 600;
+        font-size: 36px;
+    }
+
+    &__item {
+        margin-top: 30px;
+
+        label {
+            display: grid;
+            gap: 6px;
+        }
+
+        span {
+            color: #9796a1;
+        }
+
+        input {
+            box-shadow: 15px 20px 45px 0 rgba(233, 233, 233, 0.25);
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 22px 20px;
+
+            &::placeholder {
+                color: #9796a1;
+            }
+        }
+    }
+
+    &__error {
+        color: red;
+        font-size: 12px;
+        margin-top: 6px;
+    }
+
+    .enter &__btn {
+        font-weight: 600;
+        font-size: 15px;
+        text-align: center;
+        text-transform: uppercase;
+        box-shadow: 0 10px 40px 0 rgba(122, 129, 190, 0.16);
+        padding: 20px;
+        margin: 25px auto 0 auto;
+        display: block;
+        
+        &:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+    }
+
+    &__info {
+        text-align: center;
+        margin-top: 30px;
+        font-weight: 600;
+        font-size: 14px;
+        color: #5b5b5e;
+    }
+    
+    &__link {
+        color: #fe724c;
+    }
+    
+    &__desc {
+        margin-top: 20px;
+    }
+}
